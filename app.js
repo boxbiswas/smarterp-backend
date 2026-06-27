@@ -27,6 +27,8 @@ app.use(cors({
         "https://smarterp-one.vercel.app"
     ],
     credentials: true, // This allows the cookies to be sent back and forth
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With', 'Accept', 'Cookie']
 }))
 
 
