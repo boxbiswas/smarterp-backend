@@ -22,7 +22,10 @@ const app = express();
 
 // Cors configuration
 app.use(cors({
-    origin: 'http://localhost:5173', 
+    origin: [
+        "http://localhost:5173",
+        "https://smarterp-one.vercel.app"
+    ],
     credentials: true, // This allows the cookies to be sent back and forth
 }))
 
