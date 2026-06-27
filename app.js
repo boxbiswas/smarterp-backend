@@ -45,6 +45,9 @@ app.use('/', dashboardRoutes);
 app.use('/', reportRoutes);
 
 
-app.listen(process.env.PORT, () => {
-    console.log(`Server is running on port ${process.env.PORT}`);
+const PORT = process.env.PORT || 8080;
+
+// Explicitly bind to 0.0.0.0 so Railway's proxy can route traffic to it
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Server is running on port ${PORT}`);
 });
